@@ -1,0 +1,8 @@
+python-telegram-bot>=21,<22
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+openai>=1.35.0
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+pytz>=2024.1
+ 
